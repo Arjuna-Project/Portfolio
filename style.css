@@ -1863,3 +1863,38 @@ body::after {
     aspect-ratio: 340 / 440;
   }
 }
+
+/* --- Skills section fits in one screen on desktop --- */
+@media (min-width: 1025px) and (min-height: 640px) {
+  #skills {
+    min-height: 100vh;
+    min-height: 100svh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-top: calc(56px + 1.5rem); /* fixed header + breathing room */
+    padding-bottom: 1.5rem;
+    scroll-margin-top: 0;
+  }
+  #skills .section-title { margin-bottom: clamp(1.5rem, 4vh, 2.5rem); }
+  #skills .arsenal-split { gap: 2.5rem; }
+
+  /* tighter tiles */
+  #skills .skill-grid { gap: 10px; }
+  #skills .skill-tile {
+    gap: 6px;
+    padding: clamp(0.55rem, 1.6vh, 1rem) 0.5rem;
+  }
+  #skills .skill-tile i { font-size: 1.4rem; }
+  #skills .skill-tile span { font-size: 0.78rem; }
+
+  /* tighter proficiency card */
+  #skills .tech-details { padding: 1.5rem 1.75rem; }
+  #skills .tech-details h3 { font-size: 1.4rem; margin-bottom: 0.6rem; }
+  #skills .tech-details p { font-size: 0.88rem; line-height: 1.55; margin-bottom: 0.9rem; }
+  #skills .tech-category { margin-bottom: 0.7rem; }
+  #skills .tech-category:last-child { margin-bottom: 0; }
+  #skills .tech-category h4 { font-size: 0.78rem; margin-bottom: 0.4rem; }
+  #skills .tags { gap: 0.4rem; }
+  #skills .tags span { font-size: 0.75rem; padding: 0.22rem 0.7rem; }
+}
